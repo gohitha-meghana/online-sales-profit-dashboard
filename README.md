@@ -5,7 +5,7 @@ This project analyzes online sales data and visualizes key business metrics usin
 ## Tools Used
 Power BI (Dashboard creation)
 Excel (Data preparation)
-## Dataset 
+## Dataset - https://github.com/gohitha-meghana/online-sales-profit-dashboard/blob/main/sales_data.csv
 
 ## Dataset Features
 The dataset includes the following fields:
