@@ -4,7 +4,8 @@ This project analyzes online sales data and visualizes key business metrics usin
 
 ## Tools Used
 Power BI (Dashboard creation)
-SQL / Excel (Data preparation)
+Excel (Data preparation)
+## Dataset 
 
 ## Dataset Features
 The dataset includes the following fields:
@@ -40,4 +41,5 @@ Monthly Sales and Profit trends
 Sales channel comparison (Retail vs Online)
 Monthly maximum sales analysis
 Interactive filters for Product Category and Region
-## Dashboard interaction 
+
+## Dashboard interaction https://github.com/gohitha-meghana/online-sales-profit-dashboard/blob/main/online%20sales%20%26%20profits%20Dashboard.png
